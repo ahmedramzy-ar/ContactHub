@@ -1,0 +1,28 @@
+@media (max-width: 1100px) {
+    nav .nav-link.active::after {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .home .home-title {
+        font-size: 34px;
+        line-height: 44px;
+        margin-bottom: 16px;
+    }
+
+    .home .p-home {
+        font-size: 16px;
+        line-height: 26px;
+        margin-bottom: 28px;
+    }
+
+    .home .numbers {
+        margin-top: 28px;
+    }
+
+    .home .numbers .number h6 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+}

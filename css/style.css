@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.navbar {
+    background-color: #FDFDFE;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container .part-left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 30%;
+}
+
+.container .part-left .part-left-one {
+    border: none;
+    background-color: #5837F8;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.container .part-left .part-left-one .fa-person {
+    color: white;
+}
+
+.container .part-left .part-left-two {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 25px;
+}
+
+.container .part-left .part-left-two h1 {
+    line-height: 32px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #101828;
+}
+
+.container .part-left .part-left-two h1 span {
+    color: #7f22fe;
+}
+
+.container .part-left .part-left-two small {
+    font-size: 12px;
+    color: #6a7282;
+    font-weight: 500;
+    line-height: 16px;
+}
+
+.container .part-right {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.container .part-right .btn {
+    background-color: #7728FC;
+    border-radius: 20px;
+    padding-inline: 15px;
+}
+
+.container .part-right .btn span {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.container .part-right .fa-bell,
+.container .part-right .fa-gear {
+    color: #364153;
+}
+
+.container .part-right .IMG {
+    width: 15%;
+    border: none;
+}
+
+.container .part-right .IMG img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* ||||||||||||||||||||| */
+
+#section-one {
+    background-color: #F8FAFC;
+    margin-top: 10px;
+    min-height: 100vh;
+}
+
+.container ._cards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 15px;
+    width: 90%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.container ._cards ._card {
+    width: 30%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid rgba(231, 220, 220, 0.945);
+    border-radius: 20px;
+}
+
+.container ._cards ._card .one {
+    background-color: #1A66FE;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.container ._cards ._card .one .fa-users {
+    color: white;
+}
+
+.container ._cards ._card .card-info {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+    color: #6a7282;
+}
+
+.container ._cards ._card .two {
+    background-color: #FF7E00;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.container ._cards ._card .two .fa-star {
+    color: white;
+}
+
+.container ._cards ._card .three {
+    background-color: #EE002A;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.container ._cards ._card .three .fa-heart-pulse {
+    color: white;
+}
+
+/* ||||||||||| */
+
+.The_Part_Two {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.The_Part_Two .section-two-part-left {
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container .section-two-part-left h2 {
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 700;
+    color: #101828;
+}
+
+.container .section-two-part-left p {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #6a7282;
+}
+
+._input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid rgba(231, 220, 220, 0.945);
+    border-radius: 12px;
+    outline: none;
+}
+
+.section-two-part-right {
+    width: 40%;
+}
+
+.section-two-part-right .thesame {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #FFF8ED;
+    border: 1px solid #ffe4c4;
+    border-radius: 12px;
+}
+
+.section-two-part-right .thesame .top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #FFF8ED;
+    margin-bottom: 10px;
+}
+
+.section-two-part-right .thesame .top .top-one {
+    background-color: #FF7A00;
+    border-radius: 10px;
+    padding: 5px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.section-two-part-right .thesame .top .top-one .fa-star,
+.section-two-part-right .thesame .top .top-one .fa-heart-pulse {
+    color: white;
+}
+
+.section-two-part-right .top-two h2 {
+    font-size: 16px;
+    line-height: 24px;
+    color: #101828;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.section-two-part-right .top-two p {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 17px;
+    color: #6a7282;
+    margin: 0;
+}
+
+.section-two-part-right .bottom {
+    background-color: #FFFFFF;
+    height: 100px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ||||||||||||||| */
+
+.contact-card {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.contact-body {
+    padding: 20px;
+}
+
+/* الهيدر */
+.contact-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ff1744, #e60073);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contact-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* صفوف البيانات (تليفون / إيميل / عنوان) */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-box {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.phone-row .icon-box {
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
+}
+
+.info-text {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* ألوان الخلفيات والأيقونات */
+.blue-bg {
+    background-color: #eef4ff;
+    color: #2563eb;
+}
+
+.purple-bg {
+    background-color: #f3e8ff;
+    color: #7c3aed;
+}
+
+.green-bg {
+    background-color: #dcfce7;
+    color: #059669;
+}
+
+/* التاج */
+.tag-badge {
+    display: inline-block;
+    background-color: #e6faef;
+    color: #059669;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 8px;
+}
+
+/* الفوتر والأزرار */
+.contact-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.footer-left,
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+    opacity: 0.85;
+}
+
+.icon-btn {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    color: #64748b;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.icon-btn:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
